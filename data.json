@@ -1,0 +1,270 @@
+{
+  "site": {
+    "brand": "MONIR",
+    "handle": "monir",
+    "codename": "Monir",
+    "firstName": "Monirul",
+    "lastName": "Islam",
+    "fullName": "Monirul Islam",
+    "title": "Hobbyist Coder · Personal Video Creator · Future Ethical Hacking Enthusiast",
+    "tagline": "Build for fun. Learn every day.",
+    "intro": "Hobbyist coder & personal video creator for fun — not full-time. Future coding & ethical hacking enthusiast. Based in Al Sadd, Doha, Qatar, originally from Kishoreganj, Bangladesh.",
+    "aboutLead": "I’m Monir — known as Monirul Islam — based in Al Sadd, Doha, Qatar, with roots in Kishoreganj, Bangladesh.",
+    "aboutBio": "I build things and make personal videos purely for fun and as a hobby. Most of what I do comes from curiosity and a strong passion for future coding and ethical hacking.",
+    "location": "Al Sadd, Doha, Qatar",
+    "hometown": "Kishoreganj, Bangladesh",
+    "availability": "Hobby mode · open to collabs",
+    "url": "http://127.0.0.1:3000",
+    "year": 2026
+  },
+  "contact": {
+    "phoneDisplay": "+974 31241746",
+    "phoneRaw": "97431241746",
+    "whatsapp": "https://wa.me/97431241746?text=Assalamu%20Alaikum%20Monir!%20I%20visited%20your%20website.",
+    "email": "md3363010@gmail.com"
+  },
+  "profile": {
+    "username": "monirul_islam_monir_1",
+    "displayName": "Monirul Islam",
+    "tiktokName": "ᴵᴬᴹܔMONIR×͜×｟ 🗿⃢🌪️ ｠",
+    "bio": "Hobbyist coder & personal video creator for fun — not full-time.\nFuture coding & ethical hacking enthusiast.\nAl Sadd, Doha, Qatar | Kishoreganj, Bangladesh.",
+    "roles": [
+      "Python Developer",
+      "Web & Automation Coder",
+      "Tech & Security Enthusiast",
+      "Content Creator"
+    ],
+    "avatar": "media/avatar.jpg",
+    "url": "https://www.tiktok.com/@monirul_islam_monir_1",
+    "certification": "Certified in Database Management",
+    "statsMode": "live",
+    "stats": {
+      "followers": 1742,
+      "likes": 32100,
+      "following": 850,
+      "videos": 10
+    }
+  },
+  "skills": [
+    {
+      "title": "Python Scripting & Automation",
+      "short": "Python",
+      "level": 92,
+      "icon": "python",
+      "desc": "Building scripts, bots, data tools and workflow automation that remove repetitive work and make systems talk to each other.",
+      "tags": [
+        "Python",
+        "Automation",
+        "APIs",
+        "Scripting"
+      ],
+      "terminal": "python3 automate.py --run"
+    },
+    {
+      "title": "Web Development",
+      "short": "Web",
+      "level": 88,
+      "icon": "code",
+      "desc": "Responsive, interactive interfaces and full-stack apps with semantic HTML, modern CSS, JavaScript and Node.js.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Node.js"
+      ],
+      "terminal": "npm run build"
+    },
+    {
+      "title": "Database Management & SQL",
+      "short": "Database",
+      "level": 86,
+      "icon": "database",
+      "desc": "Certified in database design and management — structured schemas, clean queries, normalization and data integrity.",
+      "tags": [
+        "SQL",
+        "MySQL",
+        "DB Design",
+        "Certified"
+      ],
+      "terminal": "SELECT * FROM skills;"
+    },
+    {
+      "title": "Linux / Termux CLI & Networking",
+      "short": "Linux",
+      "level": 84,
+      "icon": "terminal",
+      "desc": "Comfortable in the shell: Linux tooling, Termux workflows, Bash automation and hands-on network diagnostics.",
+      "tags": [
+        "Linux",
+        "Termux",
+        "Bash",
+        "Networking"
+      ],
+      "terminal": "ssh user@host"
+    },
+    {
+      "title": "Mobile Hardware & Software Diagnostics",
+      "short": "Diagnostics",
+      "level": 90,
+      "icon": "chip",
+      "desc": "Hands-on troubleshooting, flashing, repair and performance tuning across Android hardware and software.",
+      "tags": [
+        "Hardware",
+        "Diagnostics",
+        "Android",
+        "Repair"
+      ],
+      "terminal": "adb devices -l"
+    }
+  ],
+  "facts": [
+    {
+      "icon": "pin",
+      "label": "Current base",
+      "value": "Al Sadd, Doha, Qatar"
+    },
+    {
+      "icon": "home",
+      "label": "Hometown",
+      "value": "Kishoreganj, Bangladesh"
+    },
+    {
+      "icon": "badge",
+      "label": "Certification",
+      "value": "Database Management"
+    },
+    {
+      "icon": "code",
+      "label": "Core focus",
+      "value": "Python · Automation · Web"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "bolt",
+      "title": "Build with purpose",
+      "text": "Every project starts with a real problem. I design simple systems that are fast, reliable and genuinely useful."
+    },
+    {
+      "icon": "gear",
+      "title": "Automate the boring",
+      "text": "From scripts to workflows, I remove repetitive steps so people can spend time on the work that actually matters."
+    },
+    {
+      "icon": "spark",
+      "title": "Create & connect",
+      "text": "Code is one language, content is another. Both are about making ideas clear, human and memorable."
+    }
+  ],
+  "socials": [
+    {
+      "brand": "whatsapp",
+      "label": "WhatsApp",
+      "handle": "+974 31241746",
+      "url": "https://wa.me/97431241746?text=Assalamu%20Alaikum%20Monir!%20I%20visited%20your%20website.",
+      "primary": true
+    },
+    {
+      "brand": "tiktok",
+      "label": "TikTok",
+      "handle": "@monirul_islam_monir_1",
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1"
+    },
+    {
+      "brand": "facebook",
+      "label": "Facebook",
+      "handle": "Monirul Islam",
+      "url": "https://www.facebook.com/share/1N4iXja7Y7/"
+    },
+    {
+      "brand": "instagram",
+      "label": "Instagram",
+      "handle": "@monirulislammonir420",
+      "url": "https://www.instagram.com/monirulislammonir420?evlk=dHlveXZlemNxNTQz"
+    },
+    {
+      "brand": "x",
+      "label": "X / Twitter",
+      "handle": "@MdMonir287625",
+      "url": "https://x.com/MdMonir287625"
+    },
+    {
+      "brand": "email",
+      "label": "Email",
+      "handle": "md3363010@gmail.com",
+      "url": "mailto:md3363010@gmail.com"
+    }
+  ],
+  "videos": [
+    {
+      "id": "7713400329982758196",
+      "desc": "@𝐉ᥙ𝗇ⲁŷėժ乇𝙫𝑎𝓷 @শেষ পৃষ্ঠা...! 🥹❤️ School life with friends is a collection of unforgettable memories. Those silly jokes, endless laughter, classroom fun, and beautiful moments will stay in our hearts forever. No matter how old we grow, we will always miss those golden days! 🏫🎒❤️ #SchoolLife #FriendsForever #GoldenMemories #SchoolDays #Friendship ❤️",
+      "cover": "media/cover-1.jpg",
+      "playCount": 92,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7713400329982758196"
+    },
+    {
+      "id": "7713024106278440213",
+      "desc": "🙃🫠",
+      "cover": "media/cover-2.jpg",
+      "playCount": 151,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7713024106278440213"
+    },
+    {
+      "id": "7711179398392581397",
+      "desc": "😎🔪",
+      "cover": "media/cover-3.jpg",
+      "playCount": 235,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7711179398392581397"
+    },
+    {
+      "id": "7709849557433290005",
+      "desc": "I left home that early morning, and never returned…",
+      "cover": "media/cover-4.jpg",
+      "playCount": 130,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7709849557433290005"
+    },
+    {
+      "id": "7700356096975736116",
+      "desc": "Happy Birthday to me ❤️🥺.",
+      "cover": "media/cover-5.jpg",
+      "playCount": 263,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7700356096975736116"
+    },
+    {
+      "id": "7696291794849467669",
+      "desc": "wait and see............ 🤫☠️",
+      "cover": "media/cover-6.jpg",
+      "playCount": 191,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7696291794849467669"
+    },
+    {
+      "id": "7694670117514349845",
+      "desc": "যত সুন্দর দেশে ওই থাকি না কেন নিজের দেশের প্রতি আলাদা একটা টান আছে 🇧🇩❤️",
+      "cover": "media/cover-7.jpg",
+      "playCount": 272,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7694670117514349845"
+    },
+    {
+      "id": "7691722762624175380",
+      "desc": "ordinary 🍁❤️‍🩹",
+      "cover": "media/cover-8.jpg",
+      "playCount": 349,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7691722762624175380"
+    },
+    {
+      "id": "7689518935477194004",
+      "desc": "Naruto true line 😅💔",
+      "cover": "media/cover-9.jpg",
+      "playCount": 274,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7689518935477194004"
+    },
+    {
+      "id": "7687367052817943829",
+      "desc": "You only fail when you stop trying. 🎯 #consistency",
+      "cover": "media/cover-10.jpg",
+      "playCount": 245,
+      "url": "https://www.tiktok.com/@monirul_islam_monir_1/video/7687367052817943829"
+    }
+  ]
+}

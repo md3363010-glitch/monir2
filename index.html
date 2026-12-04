@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cyber">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>MONIR — Monirul Islam | Hobbyist Coder &amp; Creator</title>
+  <meta name="description" content="MONIR — Monirul Islam. Hobbyist coder and personal video creator, future coding and ethical hacking enthusiast. Al Sadd, Doha, Qatar | Kishoreganj, Bangladesh." />
+  <meta name="theme-color" content="#05070d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MONIR — Monirul Islam | Hobbyist Coder &amp; Creator" />
+  <meta property="og:description" content="Hobbyist coder and personal video creator for fun. Explore MONIR's skills, content and links." />
+  <meta property="og:image" content="media/avatar.jpg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("monir-theme");
+      if (savedTheme === "cyber" || savedTheme === "emerald" || savedTheme === "gold") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <noscript>
+    <style>
+      .welcome { display: none !important; }
+      .site { opacity: 1 !important; transform: none !important; }
+      .reveal, .reveal-scale { opacity: 1 !important; transform: none !important; }
+      body { overflow: auto !important; }
+    </style>
+  </noscript>
+</head>
+<body class="locked">
+  <!-- ================= WELCOME GATE ================= -->
+  <section class="welcome" id="welcome" role="dialog" aria-modal="true" aria-label="Welcome to MONIR — Monirul Islam">
+    <span class="welcome-corner top-left" aria-hidden="true">root@monir:~#</span>
+    <span class="welcome-corner top-right" aria-hidden="true">SYS.VER // 3.0</span>
+    <span class="welcome-corner bottom-left" aria-hidden="true">&gt; NODE_MONIR ONLINE</span>
+    <span class="welcome-corner bottom-right" aria-hidden="true">25.2854° N / 51.5310° E</span>
+
+    <div class="welcome-inner">
+      <svg class="hex-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path class="hex-outline" d="M32 4.5 55.8 18.2v27.6L32 59.5 8.2 45.8V18.2L32 4.5Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+        <path class="hex-inner" d="M32 13 48.5 22.5v19L32 51 15.5 41.5v-19L32 13Z" stroke="currentColor" stroke-width="1.1" opacity=".5"/>
+        <path class="term-chevron" d="m22.5 27 6 5-6 5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="term-cursor" d="M33.5 37.5h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+
+      <div class="welcome-cube" aria-hidden="true">
+        <div class="cube">
+          <span class="cube-face front"></span>
+          <span class="cube-face back"></span>
+          <span class="cube-face right"></span>
+          <span class="cube-face left"></span>
+          <span class="cube-face top"></span>
+          <span class="cube-face bottom"></span>
+        </div>
+      </div>
+
+      <h1 class="welcome-name">MONIR</h1>
+      <p class="welcome-full">Monirul Islam</p>
+      <p class="welcome-tag">Hobbyist coder &amp; personal video creator for fun — not full-time.<br />Future coding &amp; ethical hacking enthusiast.</p>
+      <p class="welcome-location">Al Sadd, Doha, Qatar <span>|</span> Kishoreganj, Bangladesh</p>
+
+      <button class="btn btn-primary welcome-btn" id="enterBtn" type="button">
+        Know About Me <span aria-hidden="true">&gt;</span>
+      </button>
+      <p class="welcome-hint">root@monir:~# press to decrypt identity</p>
+    </div>
+  </section>
+
+  <!-- ================= SITE ================= -->
+  <div class="site" id="site" inert>
+    <div class="site-bg" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+      <span class="grid-lines"></span>
+    </div>
+
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="MONIR — Monirul Islam, home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M32 4.5 55.8 18.2v27.6L32 59.5 8.2 45.8V18.2L32 4.5Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M32 13 48.5 22.5v19L32 51 15.5 41.5v-19L32 13Z" stroke="currentColor" stroke-width="1.1" opacity=".5"/>
+              <path d="m22.5 27 6 5-6 5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M33.5 37.5h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>MONIR</strong>
+            <span>// Monirul Islam</span>
+          </span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home" class="active"><span>01</span> Home</a>
+          <a href="#about"><span>02</span> About</a>
+          <a href="#skills"><span>03</span> Skills</a>
+          <a href="#mindset"><span>04</span> Mindset</a>
+          <a href="#tiktok"><span>05</span> TikTok</a>
+          <a href="#socials"><span>06</span> Links</a>
+          <a href="#contact"><span>07</span> Contact</a>
+          <a class="nav-mobile-wa" data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+
+        <div class="nav-actions">
+          <div class="theme-wrap">
+            <button class="theme-btn" id="themeBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu" aria-label="Change theme">
+              <span class="theme-orb" aria-hidden="true"></span>
+              <span class="theme-name" id="themeLabel">Cyber</span>
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="theme-menu" id="themeMenu" role="menu" aria-label="Choose a theme">
+              <button type="button" role="menuitemradio" data-theme-choice="cyber" aria-checked="true">
+                <span class="swatch swatch-cyber"></span><span><strong>Cyber Midnight</strong><small>Neon cyan / purple</small></span>
+              </button>
+              <button type="button" role="menuitemradio" data-theme-choice="emerald" aria-checked="false">
+                <span class="swatch swatch-emerald"></span><span><strong>Emerald Matrix</strong><small>Hacker green</small></span>
+              </button>
+              <button type="button" role="menuitemradio" data-theme-choice="gold" aria-checked="false">
+                <span class="swatch swatch-gold"></span><span><strong>Royal Gold Dark</strong><small>Gold / amber glow</small></span>
+              </button>
+            </div>
+          </div>
+
+          <a class="btn btn-wa btn-sm nav-wa" data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+            WhatsApp
+          </a>
+
+          <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow reveal"><i class="live-dot"></i> <span id="availabilityText">Hobby mode · open to collabs</span> <b>/</b> DOHA, QA</span>
+            <h1 class="hero-title reveal" style="--d:.05s">
+              <span class="hero-name">MONIR</span>
+              <span class="hero-full">Monirul Islam</span>
+            </h1>
+            <div class="role-line reveal" style="--d:.1s">
+              <span class="prompt">&gt;_</span>
+              <span id="roleTyping">Python Developer</span>
+              <span class="caret" aria-hidden="true"></span>
+            </div>
+            <p class="hero-bio reveal" id="heroIntro" style="--d:.16s">
+              Hobbyist coder and personal video creator for fun — not full-time. A future coding and ethical hacking enthusiast based in Al Sadd, Doha, Qatar, with roots in Kishoreganj, Bangladesh.
+            </p>
+            <div class="hero-badges reveal" style="--d:.22s">
+              <span class="badge"><span aria-hidden="true">📍</span> Al Sadd, Doha, Qatar</span>
+              <span class="badge"><span aria-hidden="true">🇧🇩</span> Kishoreganj, Bangladesh</span>
+              <span class="badge accent"><span aria-hidden="true">🏅</span> Database Management</span>
+            </div>
+            <div class="hero-actions reveal" style="--d:.28s">
+              <a class="btn btn-wa" data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+                Instant WhatsApp
+              </a>
+              <a class="btn btn-ghost" href="#about">Know About Me <span aria-hidden="true">&gt;</span></a>
+            </div>
+            <div class="hero-contact reveal" style="--d:.34s">
+              <a class="contact-chip" data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener"><span aria-hidden="true">☎</span> <span data-phone-text>+974 31241746</span></a>
+              <a class="contact-chip" data-email-link href="mailto:md3363010@gmail.com"><span aria-hidden="true">✉</span> <span data-email-text>md3363010@gmail.com</span></a>
+            </div>
+          </div>
+
+          <aside class="profile-card card reveal" style="--d:.12s">
+            <div class="profile-top">
+              <span class="status"><i class="live-dot"></i> ONLINE</span>
+              <span class="mono">root@monir:~#</span>
+            </div>
+            <div class="profile-avatar">
+              <span class="avatar-ring ring-a" aria-hidden="true"></span>
+              <span class="avatar-ring ring-b" aria-hidden="true"></span>
+              <img id="heroAvatar" src="media/avatar.jpg" alt="Monirul Islam" width="128" height="128" />
+              <span class="avatar-tag">M//</span>
+            </div>
+            <h2>MONIR</h2>
+            <p class="profile-full" data-full-name>Monirul Islam</p>
+            <p class="profile-role">Python Developer <span>·</span> Ethical Hacking Enthusiast</p>
+            <p class="profile-location">Al Sadd, Doha, Qatar <span>|</span> Kishoreganj, Bangladesh</p>
+            <div class="profile-stats">
+              <div><strong class="counter" data-stat="followers" data-count="1742" data-format="compact">0</strong><span>Followers</span></div>
+              <div><strong class="counter" data-stat="likes" data-count="32100" data-format="compact">0</strong><span>Likes</span></div>
+              <div><strong class="counter" data-stat="videos" data-count="10" data-format="number">0</strong><span>Videos</span></div>
+            </div>
+            <div class="profile-socials" id="heroSocials" role="group" aria-label="Social profiles"></div>
+            <a class="profile-cta" data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener">Let's talk on WhatsApp <span aria-hidden="true">↗</span></a>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="section" id="about">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <span class="kicker reveal">01 // IDENTITY</span>
+              <h2 class="section-title reveal" style="--d:.05s">Behind the <span class="grad">code.</span></h2>
+            </div>
+            <p class="section-sub reveal" style="--d:.1s">Hobbyist by choice, curious by default — building for fun and learning in public.</p>
+          </header>
+
+          <div class="grid-2 about-grid">
+            <article class="about-card card reveal">
+              <div class="about-photo">
+                <img src="media/avatar.jpg" alt="Monirul Islam" width="160" height="160" />
+                <span class="about-tag mono">M//</span>
+              </div>
+              <div class="about-copy">
+                <span class="about-role">// MONIR · PYTHON · AUTOMATION · WEB</span>
+                <h3>MONIR <small data-full-name>Monirul Islam</small></h3>
+                <p class="about-lead" id="aboutLead">I'm Monir — known as Monirul Islam — based in Al Sadd, Doha, with roots in Kishoreganj, Bangladesh.</p>
+                <p class="about-body" id="aboutBio">I build things and make personal videos purely for fun and as a hobby. Most of what I do comes from curiosity and a strong passion for future coding and ethical hacking.</p>
+                <div class="tags"><span>Python</span><span>Automation</span><span>JavaScript</span><span>SQL</span><span>Linux</span><span>Content</span></div>
+              </div>
+            </article>
+
+            <div class="about-side">
+              <div class="facts-grid" id="factsGrid"></div>
+              <div class="highlights-grid" id="highlightGrid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+      <section class="section" id="skills">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <span class="kicker reveal">02 // ARSENAL</span>
+              <h2 class="section-title reveal" style="--d:.05s">Technical &amp; <span class="grad">Coding Skills</span></h2>
+            </div>
+            <div class="terminal card reveal" style="--d:.1s" aria-hidden="true">
+              <div class="terminal-bar"><i></i><i></i><i></i><span>root@monir:~#</span></div>
+              <pre><span class="t-prompt">root@monir:~#</span> ./boot --profile
+<span class="t-out">&gt; CONNECTING TO MONIR_NODE... ACCESS GRANTED</span>
+<span class="t-prompt">$</span> whoami
+<span class="t-out">monir · hobbyist_coder · future_ethical_hacker</span>
+<span class="t-prompt">$</span> <span class="t-caret">▌</span></pre>
+            </div>
+          </header>
+
+          <div class="skills-grid" id="skillsGrid">
+            <div class="skeleton-card"></div><div class="skeleton-card"></div>
+            <div class="skeleton-card"></div><div class="skeleton-card"></div>
+          </div>
+
+          <div class="skills-footer card reveal">
+            <div><span class="mono">🏅</span><strong>Certified</strong><small>Database Management</small></div>
+            <div><span class="mono">5+</span><strong>Core disciplines</strong><small>code · data · systems</small></div>
+            <div><span class="mono">∞</span><strong>Always learning</strong><small>new tools, new problems</small></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MINDSET ================= -->
+      <section class="section" id="mindset">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <span class="kicker reveal">03 // MINDSET</span>
+              <h2 class="section-title reveal" style="--d:.05s">Mindset &amp; <span class="grad">Motivation</span></h2>
+            </div>
+            <p class="section-sub reveal" style="--d:.1s">Three reminders for anyone building after hours.</p>
+          </header>
+
+          <article class="mindset-card card reveal">
+            <div class="mindset-head">
+              <span class="mono">&gt; MINDSET_&amp;_MOTIVATION</span>
+              <span class="mindset-count mono" id="mindsetCount">01 / 03</span>
+            </div>
+            <blockquote class="mindset-quote" id="mindsetQuote" aria-live="polite">
+              You don’t need a fancy degree or a full-time title to start building. Pure curiosity and consistency can turn any free-time hobby into real power.
+            </blockquote>
+            <div class="mindset-foot">
+              <div class="mindset-dots" id="mindsetDots" role="group" aria-label="Choose a quote">
+                <button type="button" class="active" data-quote="0" aria-label="Quote 1" aria-current="true"></button>
+                <button type="button" data-quote="1" aria-label="Quote 2"></button>
+                <button type="button" data-quote="2" aria-label="Quote 3"></button>
+              </div>
+              <button class="btn btn-ghost btn-sm mindset-next" id="nextQuote" type="button">Next <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= TIKTOK ================= -->
+      <section class="section" id="tiktok">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <span class="kicker reveal">04 // CONTENT</span>
+              <h2 class="section-title reveal" style="--d:.05s">From the <span class="grad">feed.</span></h2>
+            </div>
+            <a class="text-link reveal" id="feedHandle" data-tiktok-link href="https://www.tiktok.com/@monirul_islam_monir_1" target="_blank" rel="noopener" style="--d:.1s"><span id="feedHandleText">@monirul_islam_monir_1</span> <span>↗</span></a>
+          </header>
+
+          <article class="tiktok-card card reveal" aria-label="TikTok profile">
+            <div class="tc-avatar">
+              <img id="tiktokAvatar" src="media/avatar.jpg" alt="Monirul Islam TikTok profile" width="104" height="104" />
+              <span class="tc-badge" aria-hidden="true">♪</span>
+            </div>
+            <div class="tc-main">
+              <div class="tc-title-row">
+                <h3 id="tiktokName">MONIR</h3>
+                <span class="sync-badge" id="syncBadge"><i></i><span>CHECKING</span></span>
+              </div>
+              <p class="tc-fullname" data-full-name>Monirul Islam</p>
+              <a class="tc-handle" id="tiktokHandle" data-tiktok-link href="https://www.tiktok.com/@monirul_islam_monir_1" target="_blank" rel="noopener">@monirul_islam_monir_1</a>
+              <p class="tc-bio" id="tiktokBio">Assalamu Alaikum · From Bangladesh 🇧🇩 · Living in Doha 🇶🇦</p>
+              <div class="tc-actions">
+                <a class="btn btn-primary btn-sm" data-tiktok-link href="https://www.tiktok.com/@monirul_islam_monir_1" target="_blank" rel="noopener">Follow on TikTok</a>
+                <button class="btn btn-ghost btn-sm" id="copyBtn" type="button">Copy link</button>
+                <button class="icon-btn" id="refreshBtn" type="button" aria-label="Refresh TikTok data" title="Refresh TikTok data">↻</button>
+              </div>
+            </div>
+            <div class="tc-stats">
+              <div><strong class="counter" data-stat="followers" data-count="1742" data-format="compact">0</strong><span>Followers</span></div>
+              <div><strong class="counter" data-stat="likes" data-count="32100" data-format="compact">0</strong><span>Likes</span></div>
+              <div><strong class="counter" data-stat="videos" data-count="10" data-format="number">0</strong><span>Videos</span></div>
+            </div>
+          </article>
+
+          <div class="video-grid" id="videoGrid" aria-live="polite">
+            <div class="skeleton-card"></div><div class="skeleton-card"></div>
+            <div class="skeleton-card"></div><div class="skeleton-card"></div>
+          </div>
+          <p class="grid-note" id="gridNote">Tap any video for a quick preview.</p>
+        </div>
+      </section>
+
+      <!-- ================= SOCIALS ================= -->
+      <section class="section" id="socials">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <span class="kicker reveal">05 // NETWORK</span>
+              <h2 class="section-title reveal" style="--d:.05s">Find me <span class="grad">online.</span></h2>
+            </div>
+            <p class="section-sub reveal" style="--d:.1s">One tap to follow, message or say assalamu alaikum.</p>
+          </header>
+          <div class="social-grid" id="socialGrid">
+            <div class="skeleton-card"></div><div class="skeleton-card"></div>
+            <div class="skeleton-card"></div><div class="skeleton-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <span class="kicker reveal">06 // CONNECT</span>
+              <h2 class="section-title reveal" style="--d:.05s">Let's build <span class="grad">something.</span></h2>
+            </div>
+            <p class="section-sub reveal" style="--d:.1s">A project, a collab, or just a hello — my WhatsApp is always open.</p>
+          </header>
+
+          <div class="grid-2 contact-grid">
+            <form class="wa-form card reveal" id="waForm" novalidate>
+              <div class="form-head">
+                <div><span class="mono">DIRECT MESSAGE // WHATSAPP</span><h3>Send me a message</h3></div>
+                <span class="form-status"><i class="live-dot"></i> INSTANT</span>
+              </div>
+              <label class="field"><span>Your name</span><input id="waName" name="name" type="text" placeholder="e.g. Ahmed" maxlength="60" autocomplete="name" required /></label>
+              <label class="field"><span>Message <em id="waCount">0 / 800</em></span><textarea id="waMessage" name="message" rows="4" maxlength="800" placeholder="Tell me what you have in mind…" required></textarea></label>
+              <div class="quick-chips" role="group" aria-label="Quick message ideas">
+                <button type="button" data-fill="I'd like to discuss a project idea.">Project idea</button>
+                <button type="button" data-fill="I'd like to collaborate on some content.">Collaboration</button>
+                <button type="button" data-fill="Assalamu Alaikum, just saying hello!">Say hello</button>
+              </div>
+              <div class="form-foot">
+                <small>Opens WhatsApp with your message pre-filled.</small>
+                <button class="btn btn-wa" type="submit">Send on WhatsApp</button>
+              </div>
+            </form>
+
+            <div class="contact-panel">
+              <div class="contact-list card reveal">
+                <a class="contact-row" data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener">
+                  <span class="contact-ico">☎</span>
+                  <span class="contact-copy"><small>WhatsApp / Phone</small><strong data-phone-text>+974 31241746</strong></span>
+                  <span class="contact-arrow">↗</span>
+                </a>
+                <a class="contact-row" data-email-link href="mailto:md3363010@gmail.com">
+                  <span class="contact-ico">✉</span>
+                  <span class="contact-copy"><small>Email</small><strong data-email-text>md3363010@gmail.com</strong></span>
+                  <span class="contact-arrow">↗</span>
+                </a>
+                <div class="contact-row static">
+                  <span class="contact-ico">◈</span>
+                  <span class="contact-copy"><small>Location</small><strong>Al Sadd, Doha, Qatar | Kishoreganj, Bangladesh</strong></span>
+                  <span class="contact-arrow mono">QA/BD</span>
+                </div>
+                <div class="contact-actions">
+                  <button class="btn btn-ghost btn-sm" id="copyLinkBtn" type="button">Copy link</button>
+                  <button class="btn btn-ghost btn-sm" id="showQrBtn" type="button">QR code</button>
+                </div>
+              </div>
+
+              <div class="availability card reveal">
+                <div class="availability-head"><i class="live-dot"></i><span class="mono">CURRENT STATUS</span></div>
+                <p><strong>Hobby mode.</strong> Open to casual collabs, coding experiments and creative conversations.</p>
+                <div class="availability-foot"><span class="mono" id="dohaTime">--:--</span><span>Doha local time</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="brand small" href="#home" aria-label="MONIR — Monirul Islam, home">
+            <span class="brand-mark">
+              <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M32 4.5 55.8 18.2v27.6L32 59.5 8.2 45.8V18.2L32 4.5Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                <path d="M32 13 48.5 22.5v19L32 51 15.5 41.5v-19L32 13Z" stroke="currentColor" stroke-width="1.1" opacity=".5"/>
+                <path d="m22.5 27 6 5-6 5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M33.5 37.5h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text"><strong>MONIR</strong><span>// Monirul Islam</span></span>
+          </a>
+          <p>© <span id="year">2026</span> MONIR · Monirul Islam. Built with code, curiosity &amp; neon.</p>
+        </div>
+        <div class="footer-links">
+          <a data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener"><span data-phone-text>+974 31241746</span></a>
+          <a data-email-link href="mailto:md3363010@gmail.com"><span data-email-text>md3363010@gmail.com</span></a>
+        </div>
+        <div class="footer-actions">
+          <button class="footer-btn" id="replayWelcome" type="button">Replay welcome <span>↺</span></button>
+          <a class="back-top" href="#home">Back to top <span>↑</span></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ================= FLOATING WHATSAPP ================= -->
+  <a class="wa-float" data-wa-link href="https://wa.me/97431241746" target="_blank" rel="noopener" aria-label="Chat instantly on WhatsApp">
+    <svg viewBox="0 0 24 24" width="27" height="27" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+    <span class="wa-tooltip">Chat with Monir</span>
+  </a>
+
+  <!-- ================= VIDEO MODAL ================= -->
+  <div class="modal" id="videoModal" aria-hidden="true" inert>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card video-modal card" role="dialog" aria-modal="true" aria-labelledby="videoTitle">
+      <button class="modal-close" type="button" data-close aria-label="Close preview">×</button>
+      <div class="video-media">
+        <img id="videoPoster" alt="" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'/%3E" />
+        <div class="media-loader" id="videoLoader"><span></span></div>
+        <iframe id="videoFrame" title="TikTok video preview" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <div class="media-note">Preview blocked? <a id="videoFallback" href="#" target="_blank" rel="noopener">Open on TikTok ↗</a></div>
+      </div>
+      <div class="video-body">
+        <div class="video-topline"><span class="mini-badge">♪ <span id="videoHandle">@monirul_islam_monir_1</span></span><span class="mini-stat" id="videoViews">— views</span></div>
+        <p class="video-desc" id="videoTitle">—</p>
+        <div class="video-actions">
+          <a class="btn btn-primary btn-sm" id="videoLink" href="#" target="_blank" rel="noopener">Open on TikTok <span>↗</span></a>
+          <div class="modal-nav">
+            <button type="button" id="prevVideo" aria-label="Previous video">←</button>
+            <span class="mono" id="videoCount">1 / 10</span>
+            <button type="button" id="nextVideo" aria-label="Next video">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= QR MODAL ================= -->
+  <div class="modal" id="qrModal" aria-hidden="true" inert>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card qr-modal card" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+      <button class="modal-close" type="button" data-close aria-label="Close QR code">×</button>
+      <span class="kicker">SCAN // CONNECT</span>
+      <h3 id="qrTitle">Open my digital hub</h3>
+      <p class="qr-sub">Point your camera at the code — or share the link.</p>
+      <div class="qr-tabs" role="tablist" aria-label="QR target">
+        <button type="button" role="tab" data-qr-target="site" aria-selected="true" class="active">Portfolio</button>
+        <button type="button" role="tab" data-qr-target="whatsapp" aria-selected="false">WhatsApp</button>
+      </div>
+      <div class="qr-frame">
+        <div class="qr-loader" id="qrLoader"><span></span></div>
+        <img id="qrImage" alt="QR code" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'/%3E" />
+      </div>
+      <p class="qr-url mono" id="qrUrl">http://127.0.0.1:3000</p>
+      <div class="qr-actions">
+        <button class="btn btn-ghost btn-sm" id="qrCopyBtn" type="button">Copy link</button>
+        <a class="btn btn-primary btn-sm" id="qrOpenBtn" href="#" target="_blank" rel="noopener">Open link <span>↗</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
